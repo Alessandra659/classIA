@@ -1,0 +1,5 @@
+.env
+radar.db
+__pycache__/
+*.log
+_archivo_descartado/
